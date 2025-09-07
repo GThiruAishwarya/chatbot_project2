@@ -1,0 +1,20 @@
+# Python virtual environments
+venv/
+.venv/
+backend/venv/
+frontend/venv/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+tts_output.mp3
+
+# Sensitive files and databases
+.env
+*.db
+*.json
+*.csv
+
+# Operating System specific files (e.g., macOS, Windows)
+.DS_Store
+Thumbs.db
